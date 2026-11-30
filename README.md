@@ -1,9 +1,9 @@
 ## 📚 Daily Reading Progress
 
 <!-- READING:START -->
-Today's reading: Al-Mu'minun 23:46–75 (30 verses)
+Today's reading: Al-Mu'minun 23:76–105 (30 verses)
 
-📊 **Stats:** 8970 verses read | 296 days active
+📊 **Stats:** 9000 verses read | 297 days active
 <!-- READING:END -->
 
 ---
@@ -11,8 +11,8 @@ Today's reading: Al-Mu'minun 23:46–75 (30 verses)
 ## ☪️ Ayah of the Day
 
 <!-- AYAHADAY:START -->
-<sub>_The Ant • Makkah • 93 Ayat_</sub><br>
-**Surah An-Naml** (27:83)
+<sub>_The Sovereignty • Makkah • 30 Ayat_</sub><br>
+**Surah Al-Mulk** (67:26)
 
 <div align="center">
 
@@ -20,17 +20,17 @@ Today's reading: Al-Mu'minun 23:46–75 (30 verses)
 
 </div>
 
-وَيَوْمَ نَحْشُرُ مِن كُلِّ أُمَّةٍ فَوْجًا مِّمَّن يُكَذِّبُ بِآيَاتِنَا فَهُمْ يُوزَعُونَ
+قُلْ إِنَّمَا الْعِلْمُ عِندَ اللَّهِ وَإِنَّمَا أَنَا نَذِيرٌ مُّبِينٌ
 
 > _Bismillahir Rahmanir Rahim_
 >
-> _Wayawma nahshuru min kulli ommatin fawjan mimman yukaththibu biayatina fahum yoozaAAoona_
+> _Qul innama alAAilmu AAinda Allahi wainnama ana natheerun mubeenun_
 >
 > _In the name of Allah, the Most Gracious, the Most Merciful_
 >
-> _˹Watch for˺ the Day We will gather from every faith-community a group of those who denied Our revelations, and they will be driven in ranks._
+> _Say, ˹O Prophet,˺ “That knowledge is with Allah alone, and I am only sent with a clear warning.”_
 
-🔗 Source: https://quran.com/27/83
+🔗 Source: https://quran.com/67/26
 
-— Jumada al-Akhirah 19, 1448H
+— Jumada al-Akhirah 20, 1448H
 <!-- AYAHADAY:END -->
