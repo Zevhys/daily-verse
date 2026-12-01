@@ -1,9 +1,9 @@
 ## 📚 Daily Reading Progress
 
 <!-- READING:START -->
-Today's reading: Al-Mu'minun 23:76–105 (30 verses)
+Today's reading: Al-Mu'minun 23:106 → An-Nur 24:17 (30 verses)
 
-📊 **Stats:** 9000 verses read | 297 days active
+📊 **Stats:** 9030 verses read | 298 days active
 <!-- READING:END -->
 
 ---
@@ -11,8 +11,8 @@ Today's reading: Al-Mu'minun 23:76–105 (30 verses)
 ## ☪️ Ayah of the Day
 
 <!-- AYAHADAY:START -->
-<sub>_The Sovereignty • Makkah • 30 Ayat_</sub><br>
-**Surah Al-Mulk** (67:26)
+<sub>_Ya Sin • Makkah • 83 Ayat_</sub><br>
+**Surah Ya-Sin** (36:54)
 
 <div align="center">
 
@@ -20,17 +20,17 @@ Today's reading: Al-Mu'minun 23:76–105 (30 verses)
 
 </div>
 
-قُلْ إِنَّمَا الْعِلْمُ عِندَ اللَّهِ وَإِنَّمَا أَنَا نَذِيرٌ مُّبِينٌ
+فَالْيَوْمَ لَا تُظْلَمُ نَفْسٌ شَيْئًا وَلَا تُجْزَوْنَ إِلَّا مَا كُنتُمْ تَعْمَلُونَ
 
 > _Bismillahir Rahmanir Rahim_
 >
-> _Qul innama alAAilmu AAinda Allahi wainnama ana natheerun mubeenun_
+> _Faalyawma la tuthlamu nafsun shayan wala tujzawna illa ma kuntum taAAmaloona_
 >
 > _In the name of Allah, the Most Gracious, the Most Merciful_
 >
-> _Say, ˹O Prophet,˺ “That knowledge is with Allah alone, and I am only sent with a clear warning.”_
+> _On that Day no soul will be wronged in the least, nor will you be rewarded except for what you used to do._
 
-🔗 Source: https://quran.com/67/26
+🔗 Source: https://quran.com/36/54
 
-— Jumada al-Akhirah 20, 1448H
+— Jumada al-Akhirah 21, 1448H
 <!-- AYAHADAY:END -->
