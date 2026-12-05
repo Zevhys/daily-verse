@@ -1,9 +1,9 @@
 ## 📚 Daily Reading Progress
 
 <!-- READING:START -->
-Today's reading: Al-Furqan 25:14–43 (30 verses)
+Today's reading: Al-Furqan 25:44–73 (30 verses)
 
-📊 **Stats:** 9120 verses read | 301 days active
+📊 **Stats:** 9150 verses read | 302 days active
 <!-- READING:END -->
 
 ---
@@ -11,8 +11,8 @@ Today's reading: Al-Furqan 25:14–43 (30 verses)
 ## ☪️ Ayah of the Day
 
 <!-- AYAHADAY:START -->
-<sub>_The Heights • Makkah • 206 Ayat_</sub><br>
-**Surah Al-A'raf** (7:190)
+<sub>_The Bee • Makkah • 128 Ayat_</sub><br>
+**Surah An-Nahl** (16:120)
 
 <div align="center">
 
@@ -20,17 +20,17 @@ Today's reading: Al-Furqan 25:14–43 (30 verses)
 
 </div>
 
-فَلَمَّا آتَاهُمَا صَالِحًا جَعَلَا لَهُ شُرَكَاءَ فِيمَا آتَاهُمَا ۚ فَتَعَالَى اللَّهُ عَمَّا يُشْرِكُونَ
+إِنَّ إِبْرَاهِيمَ كَانَ أُمَّةً قَانِتًا لِّلَّهِ حَنِيفًا وَلَمْ يَكُ مِنَ الْمُشْرِكِينَ
 
 > _Bismillahir Rahmanir Rahim_
 >
-> _Falamma atahuma salihan jaAAala lahu shurakaa feema atahuma fataAAala Allahu AAamma yushrikoona_
+> _Inna ibraheema kana ommatan qanitan lillahi haneefan walam yaku mina almushrikeena_
 >
 > _In the name of Allah, the Most Gracious, the Most Merciful_
 >
-> _But when He granted their descendants good offspring, they associated false gods in what He has given them. Exalted is Allah above what they associate ˹with Him˺!_
+> _Indeed, Abraham was a model of excellence: devoted to Allah, ˹perfectly˺ upright—not a polytheist—_
 
-🔗 Source: https://quran.com/7/190
+🔗 Source: https://quran.com/16/120
 
-— Jumada al-Akhirah 24, 1448H
+— Jumada al-Akhirah 25, 1448H
 <!-- AYAHADAY:END -->
