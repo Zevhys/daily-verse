@@ -1,9 +1,9 @@
 ## 📚 Daily Reading Progress
 
 <!-- READING:START -->
-Today's reading: Ash-Shu'ara 26:57–86 (30 verses)
+Today's reading: Ash-Shu'ara 26:87–116 (30 verses)
 
-📊 **Stats:** 9240 verses read | 305 days active
+📊 **Stats:** 9270 verses read | 306 days active
 <!-- READING:END -->
 
 ---
@@ -11,8 +11,8 @@ Today's reading: Ash-Shu'ara 26:57–86 (30 verses)
 ## ☪️ Ayah of the Day
 
 <!-- AYAHADAY:START -->
-<sub>_The Smoke • Makkah • 59 Ayat_</sub><br>
-**Surah Ad-Dukhan** (44:2)
+<sub>_The Cave • Makkah • 110 Ayat_</sub><br>
+**Surah Al-Kahf** (18:13)
 
 <div align="center">
 
@@ -20,17 +20,17 @@ Today's reading: Ash-Shu'ara 26:57–86 (30 verses)
 
 </div>
 
-وَالْكِتَابِ الْمُبِينِ
+نَّحْنُ نَقُصُّ عَلَيْكَ نَبَأَهُم بِالْحَقِّ ۚ إِنَّهُمْ فِتْيَةٌ آمَنُوا بِرَبِّهِمْ وَزِدْنَاهُمْ هُدًى
 
 > _Bismillahir Rahmanir Rahim_
 >
-> _Waalkitabi almubeeni_
+> _Nahnu naqussu AAalayka nabaahum bialhaqqi innahum fityatun amanoo birabbihim wazidnahum hudan_
 >
 > _In the name of Allah, the Most Gracious, the Most Merciful_
 >
-> _By the clear Book!_
+> _We relate to you ˹O Prophet˺ their story in truth. They were youths who truly believed in their Lord, and We increased them in guidance._
 
-🔗 Source: https://quran.com/44/2
+🔗 Source: https://quran.com/18/13
 
-— Jumada al-Akhirah 28, 1448H
+— Jumada al-Akhirah 29, 1448H
 <!-- AYAHADAY:END -->
