@@ -1,9 +1,9 @@
 ## 📚 Daily Reading Progress
 
 <!-- READING:START -->
-Today's reading: Ash-Shu'ara 26:87–116 (30 verses)
+Today's reading: Ash-Shu'ara 26:117–146 (30 verses)
 
-📊 **Stats:** 9270 verses read | 306 days active
+📊 **Stats:** 9300 verses read | 307 days active
 <!-- READING:END -->
 
 ---
@@ -11,8 +11,8 @@ Today's reading: Ash-Shu'ara 26:87–116 (30 verses)
 ## ☪️ Ayah of the Day
 
 <!-- AYAHADAY:START -->
-<sub>_The Cave • Makkah • 110 Ayat_</sub><br>
-**Surah Al-Kahf** (18:13)
+<sub>_The Clot • Makkah • 19 Ayat_</sub><br>
+**Surah Al-'Alaq** (96:14)
 
 <div align="center">
 
@@ -20,17 +20,17 @@ Today's reading: Ash-Shu'ara 26:87–116 (30 verses)
 
 </div>
 
-نَّحْنُ نَقُصُّ عَلَيْكَ نَبَأَهُم بِالْحَقِّ ۚ إِنَّهُمْ فِتْيَةٌ آمَنُوا بِرَبِّهِمْ وَزِدْنَاهُمْ هُدًى
+أَلَمْ يَعْلَم بِأَنَّ اللَّهَ يَرَىٰ
 
 > _Bismillahir Rahmanir Rahim_
 >
-> _Nahnu naqussu AAalayka nabaahum bialhaqqi innahum fityatun amanoo birabbihim wazidnahum hudan_
+> _Alam yaAAlam bianna Allaha yara_
 >
 > _In the name of Allah, the Most Gracious, the Most Merciful_
 >
-> _We relate to you ˹O Prophet˺ their story in truth. They were youths who truly believed in their Lord, and We increased them in guidance._
+> _Does he not know that Allah sees ˹all˺?_
 
-🔗 Source: https://quran.com/18/13
+🔗 Source: https://quran.com/96/14
 
-— Jumada al-Akhirah 29, 1448H
+— Rajab 1, 1448H
 <!-- AYAHADAY:END -->
