@@ -1,9 +1,9 @@
 ## 📚 Daily Reading Progress
 
 <!-- READING:START -->
-Today's reading: Ash-Shu'ara 26:147–176 (30 verses)
+Today's reading: Ash-Shu'ara 26:177–206 (30 verses)
 
-📊 **Stats:** 9330 verses read | 308 days active
+📊 **Stats:** 9360 verses read | 309 days active
 <!-- READING:END -->
 
 ---
@@ -11,8 +11,8 @@ Today's reading: Ash-Shu'ara 26:147–176 (30 verses)
 ## ☪️ Ayah of the Day
 
 <!-- AYAHADAY:START -->
-<sub>_The Star • Makkah • 62 Ayat_</sub><br>
-**Surah An-Najm** (53:5)
+<sub>_The Prostration • Makkah • 30 Ayat_</sub><br>
+**Surah As-Sajdah** (32:7)
 
 <div align="center">
 
@@ -20,17 +20,17 @@ Today's reading: Ash-Shu'ara 26:147–176 (30 verses)
 
 </div>
 
-عَلَّمَهُ شَدِيدُ الْقُوَىٰ
+الَّذِي أَحْسَنَ كُلَّ شَيْءٍ خَلَقَهُ ۖ وَبَدَأَ خَلْقَ الْإِنسَانِ مِن طِينٍ
 
 > _Bismillahir Rahmanir Rahim_
 >
-> _AAallamahu shadeedu alquwa_
+> _Allathee ahsana kulla shayin khalaqahu wabadaa khalqa alinsani min teenin_
 >
 > _In the name of Allah, the Most Gracious, the Most Merciful_
 >
-> _He has been taught by one ˹angel˺ of mighty power_
+> _Who has perfected everything He created. And He originated the creation of humankind from clay._
 
-🔗 Source: https://quran.com/53/5
+🔗 Source: https://quran.com/32/7
 
-— Rajab 2, 1448H
+— Rajab 3, 1448H
 <!-- AYAHADAY:END -->
