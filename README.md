@@ -1,9 +1,9 @@
 ## 📚 Daily Reading Progress
 
 <!-- READING:START -->
-Today's reading: Ash-Shu'ara 26:177–206 (30 verses)
+Today's reading: Ash-Shu'ara 26:207 → An-Naml 27:9 (30 verses)
 
-📊 **Stats:** 9360 verses read | 309 days active
+📊 **Stats:** 9390 verses read | 310 days active
 <!-- READING:END -->
 
 ---
@@ -11,8 +11,8 @@ Today's reading: Ash-Shu'ara 26:177–206 (30 verses)
 ## ☪️ Ayah of the Day
 
 <!-- AYAHADAY:START -->
-<sub>_The Prostration • Makkah • 30 Ayat_</sub><br>
-**Surah As-Sajdah** (32:7)
+<sub>_The Mount • Makkah • 49 Ayat_</sub><br>
+**Surah At-Tur** (52:46)
 
 <div align="center">
 
@@ -20,17 +20,17 @@ Today's reading: Ash-Shu'ara 26:177–206 (30 verses)
 
 </div>
 
-الَّذِي أَحْسَنَ كُلَّ شَيْءٍ خَلَقَهُ ۖ وَبَدَأَ خَلْقَ الْإِنسَانِ مِن طِينٍ
+يَوْمَ لَا يُغْنِي عَنْهُمْ كَيْدُهُمْ شَيْئًا وَلَا هُمْ يُنصَرُونَ
 
 > _Bismillahir Rahmanir Rahim_
 >
-> _Allathee ahsana kulla shayin khalaqahu wabadaa khalqa alinsani min teenin_
+> _Yawma la yughnee AAanhum kayduhum shayan wala hum yunsaroona_
 >
 > _In the name of Allah, the Most Gracious, the Most Merciful_
 >
-> _Who has perfected everything He created. And He originated the creation of humankind from clay._
+> _the Day their scheming will be of no benefit to them whatsoever, nor will they be helped._
 
-🔗 Source: https://quran.com/32/7
+🔗 Source: https://quran.com/52/46
 
-— Rajab 3, 1448H
+— Rajab 4, 1448H
 <!-- AYAHADAY:END -->
