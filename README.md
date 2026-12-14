@@ -1,9 +1,9 @@
 ## 📚 Daily Reading Progress
 
 <!-- READING:START -->
-Today's reading: Ash-Shu'ara 26:207 → An-Naml 27:9 (30 verses)
+Today's reading: An-Naml 27:10–39 (30 verses)
 
-📊 **Stats:** 9390 verses read | 310 days active
+📊 **Stats:** 9420 verses read | 311 days active
 <!-- READING:END -->
 
 ---
@@ -11,8 +11,8 @@ Today's reading: Ash-Shu'ara 26:207 → An-Naml 27:9 (30 verses)
 ## ☪️ Ayah of the Day
 
 <!-- AYAHADAY:START -->
-<sub>_The Mount • Makkah • 49 Ayat_</sub><br>
-**Surah At-Tur** (52:46)
+<sub>_The Stories • Makkah • 88 Ayat_</sub><br>
+**Surah Al-Qasas** (28:20)
 
 <div align="center">
 
@@ -20,17 +20,17 @@ Today's reading: Ash-Shu'ara 26:207 → An-Naml 27:9 (30 verses)
 
 </div>
 
-يَوْمَ لَا يُغْنِي عَنْهُمْ كَيْدُهُمْ شَيْئًا وَلَا هُمْ يُنصَرُونَ
+وَجَاءَ رَجُلٌ مِّنْ أَقْصَى الْمَدِينَةِ يَسْعَىٰ قَالَ يَا مُوسَىٰ إِنَّ الْمَلَأَ يَأْتَمِرُونَ بِكَ لِيَقْتُلُوكَ فَاخْرُجْ إِنِّي لَكَ مِنَ النَّاصِحِينَ
 
 > _Bismillahir Rahmanir Rahim_
 >
-> _Yawma la yughnee AAanhum kayduhum shayan wala hum yunsaroona_
+> _Wajaa rajulun min aqsa almadeenati yasAAa qala ya moosa inna almalaa yatamiroona bika liyaqtulooka faokhruj innee laka mina alnnasiheena_
 >
 > _In the name of Allah, the Most Gracious, the Most Merciful_
 >
-> _the Day their scheming will be of no benefit to them whatsoever, nor will they be helped._
+> _And there came a man, rushing from the farthest end of the city. He said, “O Moses! The chiefs are actually conspiring against you to put you to death, so leave ˹the city˺. I really advise you ˹to do so˺.”_
 
-🔗 Source: https://quran.com/52/46
+🔗 Source: https://quran.com/28/20
 
-— Rajab 4, 1448H
+— Rajab 5, 1448H
 <!-- AYAHADAY:END -->
