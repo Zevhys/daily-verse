@@ -1,9 +1,9 @@
 ## 📚 Daily Reading Progress
 
 <!-- READING:START -->
-Today's reading: An-Naml 27:10–39 (30 verses)
+Today's reading: An-Naml 27:40–69 (30 verses)
 
-📊 **Stats:** 9420 verses read | 311 days active
+📊 **Stats:** 9450 verses read | 312 days active
 <!-- READING:END -->
 
 ---
@@ -11,8 +11,8 @@ Today's reading: An-Naml 27:10–39 (30 verses)
 ## ☪️ Ayah of the Day
 
 <!-- AYAHADAY:START -->
-<sub>_The Stories • Makkah • 88 Ayat_</sub><br>
-**Surah Al-Qasas** (28:20)
+<sub>_The Poets • Makkah • 227 Ayat_</sub><br>
+**Surah Ash-Shu'ara** (26:34)
 
 <div align="center">
 
@@ -20,17 +20,17 @@ Today's reading: An-Naml 27:10–39 (30 verses)
 
 </div>
 
-وَجَاءَ رَجُلٌ مِّنْ أَقْصَى الْمَدِينَةِ يَسْعَىٰ قَالَ يَا مُوسَىٰ إِنَّ الْمَلَأَ يَأْتَمِرُونَ بِكَ لِيَقْتُلُوكَ فَاخْرُجْ إِنِّي لَكَ مِنَ النَّاصِحِينَ
+قَالَ لِلْمَلَإِ حَوْلَهُ إِنَّ هَٰذَا لَسَاحِرٌ عَلِيمٌ
 
 > _Bismillahir Rahmanir Rahim_
 >
-> _Wajaa rajulun min aqsa almadeenati yasAAa qala ya moosa inna almalaa yatamiroona bika liyaqtulooka faokhruj innee laka mina alnnasiheena_
+> _Qala lilmalai hawlahu inna hatha lasahirun AAaleemun_
 >
 > _In the name of Allah, the Most Gracious, the Most Merciful_
 >
-> _And there came a man, rushing from the farthest end of the city. He said, “O Moses! The chiefs are actually conspiring against you to put you to death, so leave ˹the city˺. I really advise you ˹to do so˺.”_
+> _Pharaoh said to the chiefs around him, “He is indeed a skilled magician,_
 
-🔗 Source: https://quran.com/28/20
+🔗 Source: https://quran.com/26/34
 
-— Rajab 5, 1448H
+— Rajab 6, 1448H
 <!-- AYAHADAY:END -->
