@@ -1,9 +1,9 @@
 ## 📚 Daily Reading Progress
 
 <!-- READING:START -->
-Today's reading: An-Naml 27:40–69 (30 verses)
+Today's reading: An-Naml 27:70 → Al-Qasas 28:6 (30 verses)
 
-📊 **Stats:** 9450 verses read | 312 days active
+📊 **Stats:** 9480 verses read | 313 days active
 <!-- READING:END -->
 
 ---
@@ -11,8 +11,8 @@ Today's reading: An-Naml 27:40–69 (30 verses)
 ## ☪️ Ayah of the Day
 
 <!-- AYAHADAY:START -->
-<sub>_The Poets • Makkah • 227 Ayat_</sub><br>
-**Surah Ash-Shu'ara** (26:34)
+<sub>_Abrahim • Makkah • 52 Ayat_</sub><br>
+**Surah Ibrahim** (14:47)
 
 <div align="center">
 
@@ -20,17 +20,17 @@ Today's reading: An-Naml 27:40–69 (30 verses)
 
 </div>
 
-قَالَ لِلْمَلَإِ حَوْلَهُ إِنَّ هَٰذَا لَسَاحِرٌ عَلِيمٌ
+فَلَا تَحْسَبَنَّ اللَّهَ مُخْلِفَ وَعْدِهِ رُسُلَهُ ۗ إِنَّ اللَّهَ عَزِيزٌ ذُو انتِقَامٍ
 
 > _Bismillahir Rahmanir Rahim_
 >
-> _Qala lilmalai hawlahu inna hatha lasahirun AAaleemun_
+> _Fala tahsabanna Allaha mukhlifa waAAdihi rusulahu inna Allaha AAazeezun thoo intiqamin_
 >
 > _In the name of Allah, the Most Gracious, the Most Merciful_
 >
-> _Pharaoh said to the chiefs around him, “He is indeed a skilled magician,_
+> _So do not think ˹O Prophet˺ that Allah will fail to keep His promise to His messengers. Allah is indeed Almighty, capable of punishment._
 
-🔗 Source: https://quran.com/26/34
+🔗 Source: https://quran.com/14/47
 
-— Rajab 6, 1448H
+— Rajab 7, 1448H
 <!-- AYAHADAY:END -->
