@@ -1,9 +1,9 @@
 ## 📚 Daily Reading Progress
 
 <!-- READING:START -->
-Today's reading: An-Naml 27:70 → Al-Qasas 28:6 (30 verses)
+Today's reading: Al-Qasas 28:7–36 (30 verses)
 
-📊 **Stats:** 9480 verses read | 313 days active
+📊 **Stats:** 9510 verses read | 314 days active
 <!-- READING:END -->
 
 ---
@@ -11,8 +11,8 @@ Today's reading: An-Naml 27:70 → Al-Qasas 28:6 (30 verses)
 ## ☪️ Ayah of the Day
 
 <!-- AYAHADAY:START -->
-<sub>_Abrahim • Makkah • 52 Ayat_</sub><br>
-**Surah Ibrahim** (14:47)
+<sub>_The Heights • Makkah • 206 Ayat_</sub><br>
+**Surah Al-A'raf** (7:180)
 
 <div align="center">
 
@@ -20,17 +20,17 @@ Today's reading: An-Naml 27:70 → Al-Qasas 28:6 (30 verses)
 
 </div>
 
-فَلَا تَحْسَبَنَّ اللَّهَ مُخْلِفَ وَعْدِهِ رُسُلَهُ ۗ إِنَّ اللَّهَ عَزِيزٌ ذُو انتِقَامٍ
+وَلِلَّهِ الْأَسْمَاءُ الْحُسْنَىٰ فَادْعُوهُ بِهَا ۖ وَذَرُوا الَّذِينَ يُلْحِدُونَ فِي أَسْمَائِهِ ۚ سَيُجْزَوْنَ مَا كَانُوا يَعْمَلُونَ
 
 > _Bismillahir Rahmanir Rahim_
 >
-> _Fala tahsabanna Allaha mukhlifa waAAdihi rusulahu inna Allaha AAazeezun thoo intiqamin_
+> _Walillahi alasmao alhusna faodAAoohu biha watharoo allatheena yulhidoona fee asmaihi sayujzawna ma kanoo yaAAmaloona_
 >
 > _In the name of Allah, the Most Gracious, the Most Merciful_
 >
-> _So do not think ˹O Prophet˺ that Allah will fail to keep His promise to His messengers. Allah is indeed Almighty, capable of punishment._
+> _Allah has the Most Beautiful Names. So call upon Him by them, and keep away from those who abuse His Names. They will be punished for what they used to do._
 
-🔗 Source: https://quran.com/14/47
+🔗 Source: https://quran.com/7/180
 
-— Rajab 7, 1448H
+— Rajab 8, 1448H
 <!-- AYAHADAY:END -->
