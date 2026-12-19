@@ -1,9 +1,9 @@
 ## 📚 Daily Reading Progress
 
 <!-- READING:START -->
-Today's reading: Al-Qasas 28:37–66 (30 verses)
+Today's reading: Al-Qasas 28:67 → Al-'Ankabut 29:8 (30 verses)
 
-📊 **Stats:** 9540 verses read | 315 days active
+📊 **Stats:** 9570 verses read | 316 days active
 <!-- READING:END -->
 
 ---
@@ -11,8 +11,8 @@ Today's reading: Al-Qasas 28:37–66 (30 verses)
 ## ☪️ Ayah of the Day
 
 <!-- AYAHADAY:START -->
-<sub>_The Forgiver • Makkah • 85 Ayat_</sub><br>
-**Surah Ghafir** (40:42)
+<sub>_The Letter "Saad" • Makkah • 88 Ayat_</sub><br>
+**Surah Sad** (38:73)
 
 <div align="center">
 
@@ -20,17 +20,17 @@ Today's reading: Al-Qasas 28:37–66 (30 verses)
 
 </div>
 
-تَدْعُونَنِي لِأَكْفُرَ بِاللَّهِ وَأُشْرِكَ بِهِ مَا لَيْسَ لِي بِهِ عِلْمٌ وَأَنَا أَدْعُوكُمْ إِلَى الْعَزِيزِ الْغَفَّارِ
+فَسَجَدَ الْمَلَائِكَةُ كُلُّهُمْ أَجْمَعُونَ
 
 > _Bismillahir Rahmanir Rahim_
 >
-> _TadAAoonanee liakfura biAllahi waoshrika bihi ma laysa lee bihi AAilmun waana adAAookum ila alAAazeezi alghaffari_
+> _Fasajada almalaikatu kulluhum ajmaAAoona_
 >
 > _In the name of Allah, the Most Gracious, the Most Merciful_
 >
-> _You invite me to disbelieve in Allah and associate with Him what I have no knowledge of, while I invite you to the Almighty, Most Forgiving._
+> _So the angels prostrated all together—_
 
-🔗 Source: https://quran.com/40/42
+🔗 Source: https://quran.com/38/73
 
-— Rajab 9, 1448H
+— Rajab 10, 1448H
 <!-- AYAHADAY:END -->
