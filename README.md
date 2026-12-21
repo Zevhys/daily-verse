@@ -1,9 +1,9 @@
 ## 📚 Daily Reading Progress
 
 <!-- READING:START -->
-Today's reading: Al-'Ankabut 29:9–38 (30 verses)
+Today's reading: Al-'Ankabut 29:39–68 (30 verses)
 
-📊 **Stats:** 9600 verses read | 317 days active
+📊 **Stats:** 9630 verses read | 318 days active
 <!-- READING:END -->
 
 ---
@@ -11,8 +11,8 @@ Today's reading: Al-'Ankabut 29:9–38 (30 verses)
 ## ☪️ Ayah of the Day
 
 <!-- AYAHADAY:START -->
-<sub>_The Table Spread • Madinah • 120 Ayat_</sub><br>
-**Surah Al-Ma'idah** (5:76)
+<sub>_The Elephant • Makkah • 5 Ayat_</sub><br>
+**Surah Al-Fil** (105:4)
 
 <div align="center">
 
@@ -20,17 +20,17 @@ Today's reading: Al-'Ankabut 29:9–38 (30 verses)
 
 </div>
 
-قُلْ أَتَعْبُدُونَ مِن دُونِ اللَّهِ مَا لَا يَمْلِكُ لَكُمْ ضَرًّا وَلَا نَفْعًا ۚ وَاللَّهُ هُوَ السَّمِيعُ الْعَلِيمُ
+تَرْمِيهِم بِحِجَارَةٍ مِّن سِجِّيلٍ
 
 > _Bismillahir Rahmanir Rahim_
 >
-> _Qul ataAAbudoona min dooni Allahi ma la yamliku lakum darran wala nafAAan waAllahu huwa alssameeAAu alAAaleemu_
+> _Tarmeehim bihijaratin min sijjeelin_
 >
 > _In the name of Allah, the Most Gracious, the Most Merciful_
 >
-> _Say, ˹O Prophet,˺ “How can you worship besides Allah those who can neither harm nor benefit you? And Allah ˹alone˺ is the All-Hearing, All-Knowing.”_
+> _that pelted them with stones of baked clay,_
 
-🔗 Source: https://quran.com/5/76
+🔗 Source: https://quran.com/105/4
 
-— Rajab 11, 1448H
+— Rajab 12, 1448H
 <!-- AYAHADAY:END -->
