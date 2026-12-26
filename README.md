@@ -1,9 +1,9 @@
 ## 📚 Daily Reading Progress
 
 <!-- READING:START -->
-Today's reading: Luqman 31:30 → As-Sajdah 32:25 (30 verses)
+Today's reading: As-Sajdah 32:26 → Al-Ahzab 33:25 (30 verses)
 
-📊 **Stats:** 9750 verses read | 322 days active
+📊 **Stats:** 9780 verses read | 323 days active
 <!-- READING:END -->
 
 ---
@@ -11,26 +11,20 @@ Today's reading: Luqman 31:30 → As-Sajdah 32:25 (30 verses)
 ## ☪️ Ayah of the Day
 
 <!-- AYAHADAY:START -->
-<sub>_The Exile • Madinah • 24 Ayat_</sub><br>
-**Surah Al-Hashr** (59:15)
+<sub>_The Repentance • Madinah • 129 Ayat_</sub><br>
+**Surah At-Tawbah** (9:76)
 
-<div align="center">
-
-بِسْمِ ٱللَّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ
-
-</div>
-
-كَمَثَلِ الَّذِينَ مِن قَبْلِهِمْ قَرِيبًا ۖ ذَاقُوا وَبَالَ أَمْرِهِمْ وَلَهُمْ عَذَابٌ أَلِيمٌ
+فَلَمَّا آتَاهُم مِّن فَضْلِهِ بَخِلُوا بِهِ وَتَوَلَّوا وَّهُم مُّعْرِضُونَ
 
 > _Bismillahir Rahmanir Rahim_
 >
-> _Kamathali allatheena min qablihim qareeban thaqoo wabala amrihim walahum AAathabun aleemun_
+> _Falamma atahum min fadlihi bakhiloo bihi watawallaw wahum muAAridoona_
 >
 > _In the name of Allah, the Most Gracious, the Most Merciful_
 >
-> _They are ˹both just˺ like those who recently went down before them: they tasted the evil consequences of their doings. And they will suffer a painful punishment._
+> _But when He gave them out of His bounty, they withheld it and turned away indifferently._
 
-🔗 Source: https://quran.com/59/15
+🔗 Source: https://quran.com/9/76
 
-— Rajab 16, 1448H
+— Rajab 17, 1448H
 <!-- AYAHADAY:END -->
